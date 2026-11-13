@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-  <meta name="description" content="REAKT: sistema de entrenamiento en desarrollo con un gateway ESP32, cinco nodos ESP32, pulsadores NA y LEDs WS2812B.">
+  <meta name="description" content="REAKT: sistema de entrenamiento en desarrollo con un gateway ESP32, cinco nodos ESP32, sensores piezoeléctricos y LEDs WS2812B.">
   <meta name="theme-color" content="#070709">
   <meta name="apple-mobile-web-app-capable" content="yes">
   <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
@@ -589,7 +589,7 @@
           <div class="node node-3"><small>Nodo 03</small></div>
           <div class="node node-4"><small>Nodo 04</small></div>
           <div class="node node-5"><small>Nodo 05</small></div>
-          <div class="stage-footer"><span>ESP-NOW</span><span>5 × ESP32</span><span>Pulsador + WS2812B</span></div>
+          <div class="stage-footer"><span>ESP-NOW</span><span>5 × ESP32</span><span>Piezoeléctrico + WS2812B</span></div>
         </div>
       </div>
     </section>
@@ -627,7 +627,7 @@
           <p class="lede">Cada capa tiene una responsabilidad clara: adquirir, iluminar, comunicar, procesar, persistir y presentar.</p>
         </header>
         <div class="architecture-shell glass" data-reveal>
-          <div class="architecture-row"><span class="step-no">01</span><div><strong>Módulos físicos</strong><p>ESP32 + pulsador mecánico NA + LED WS2812B</p></div><span>Entrada digital y estímulo visual</span></div>
+          <div class="architecture-row"><span class="step-no">01</span><div><strong>Módulos físicos</strong><p>ESP32 + sensor piezoeléctrico + LED WS2812B</p></div><span>Entrada analógica y estímulo visual</span></div>
           <div class="architecture-row"><span class="step-no">02</span><div><strong>ESP-NOW</strong><p>Comunicación inalámbrica entre nodos y gateway</p></div><span>Protocolo común</span></div>
           <div class="architecture-row"><span class="step-no">03</span><div><strong>Gateway</strong><p>ESP32 central para coordinar eventos y comunicación externa</p></div><span>Wi-Fi</span></div>
           <div class="architecture-row"><span class="step-no">04</span><div><strong>Persistencia</strong><p>Supabase / PostgreSQL para usuarios, sesiones y métricas</p></div><span>Servicio autorizado</span></div>
@@ -704,7 +704,7 @@
         <div class="requirement-list glass" data-reveal>
           <div class="requirement-row head"><span>Componente</span><span>Estado</span><span>Aplicación en REAKT</span></div>
           <div class="requirement-row"><strong>Microcontrolador</strong><span class="state">TODO</span><span>Un gateway ESP32 y cinco nodos ESP32.</span></div>
-          <div class="requirement-row"><strong>Sensor / adquisición</strong><span class="state tbd">TBD</span><span>Pulsador NA como entrada digital; requiere confirmación docente.</span></div>
+          <div class="requirement-row"><strong>Sensor / adquisición</strong><span class="state">TODO</span><span>Sensor piezoeléctrico como entrada analógica para detectar impactos.</span></div>
           <div class="requirement-row"><strong>Procesamiento</strong><span class="state">TODO</span><span>Firmware para adquisición, lógica y eventos.</span></div>
           <div class="requirement-row"><strong>Conectividad</strong><span class="state">TODO</span><span>Wi-Fi externo y ESP-NOW entre dispositivos.</span></div>
           <div class="requirement-row"><strong>Aplicación</strong><span class="state">TODO</span><span>Flutter para control, configuración y visualización.</span></div>
@@ -722,7 +722,7 @@
             <div class="person-copy"><h3>Chirino Olmedo Constantino</h3><p>Equipo REAKT - SOFTWARE - FIRMWARE</p></div>
           </article>
           <article class="person">
-            <img class="person-photo" src="assets/team/mendez-mia.jpg" alt="Mendez Mia" loading="lazy">
+            <img class="person-photo" src="assets/team/mendez-mia.jpg?v=2" alt="Mendez Mia" width="750" height="1336" loading="lazy">
             <div class="person-copy"><h3>Mendez Mia</h3><p>Equipo REAKT - HARDWARE - INVESTIGACIÓN</p></div>
           </article>
           <article class="person">
